@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Korean Nouns Beginner Vocabulary List (TOPIK) 1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="start-screen">
+        <div class="start-box">
+            <h1>Free Korean Nouns Beginner Vocabulary List (TOPIK) 1</h1>
+            <p id="start-subtitle">Practice your Korean vocabulary and get discount coupons for Korean products</p>
+            <p><b>Goal</b>: Drop the Korean blocks into the correct Romanization slots.</p>
+            <p><b>Controls</b>: Use the keyboard's ←/→/↓ keys or the buttons at the bottom of the screen.</p>
+            <p><b>Total Questions</b>: 20.</p>
+            <button id="startButton" class="button primary-button">Tap to Start</button>
+        </div>
+    </div>
+    <div id="end-screen" style="display: none;">
+        <div class="end-box">
+            <h1>Game Over</h1>
+            <p>Your Final Score: <span id="finalScore">0</span></p>
+            <p id="rewardMessage"></p>
+            <div id="couponSection" style="display: none;">
+                <div class="coupon-box">
+                    <div class="coupon-label">My Coupon Code</div>
+                    <div id="couponCodeDisplay" class="coupon-code select-none">????</div>
+                </div>
+                <p style="font-size: 0.9rem; color: #9ca3af; margin-top: 1rem;">
+                    Copy the coupon and send it to us on Facebook to redeem your online coupon.
+                </p>
+                <button id="copyButton" class="button primary-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M8 3a1 1 0 011-1h2a1 1 0 110 2H9a1 1 0 01-1-1z" />
+                        <path d="M6 3a2 2 0 00-2 2v11a2 2 0 002 2h8a2 2 0 002-2V5a2 2 0 00-2-2 3 3 0 013 3v2h-3v-2a1 1 0 112 0v1h-1a1 1 0 110 2h1v1h-1a1 1 0 110 2h1v1h-1a1 1 0 110 2h1v2a2 2 0 01-2 2H6a2 2 0 01-2-2V5a2 2 0 012-2z" />
+                    </svg>
+                    Copy Coupon
+                </button>
+            </div>
+            <a id="productLink" href="https://enstack.ph/lkstore" class="button secondary-button">View Korean Products</a>
+            <button id="restartButton" class="button secondary-button">Play Again</button>
+        </div>
+    </div>
+    <div class="game-container">
+        <div class="hud">
+            <div class="badge">Score: <span id="score">0</span></div>
+            <div class="badge">Combo: <span id="combo">0</span></div>
+            <div class="badge">Speed: <span id="speed">1.0x</span></div>
+            <div class="badge">Q: <span id="questionCount">0</span>/20</div>
+        </div>
+        <canvas id="game" width="360" height="640"></canvas>
+        <div id="coupon-overlay">
+            <p>Discount Coupon = Korean Products</p>
+            <p>Score 1500 / 15% Discount Coupon</p>
+            <p>Score 1200 / 10% Discount Coupon</p>
+        </div>
+        <div class="controls">
+            <button id="leftButton" class="control-button">
+                <span class="arrow">←</span>Left
+            </button>
+            <button id="downButton" class="control-button">
+                <span class="arrow">↓</span>Drop
+            </button>
+            <button id="rightButton" class="control-button">
+                Right<span class="arrow">→</span>
+            </button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
